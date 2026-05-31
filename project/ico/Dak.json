@@ -1,0 +1,145 @@
+{
+ "version": "auto-py-to-exe-configuration_v1",
+ "pyinstallerOptions": [
+  {
+   "optionDest": "noconfirm",
+   "value": true
+  },
+  {
+   "optionDest": "filenames",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/main.py"
+  },
+  {
+   "optionDest": "onefile",
+   "value": false
+  },
+  {
+   "optionDest": "console",
+   "value": false
+  },
+  {
+   "optionDest": "icon_file",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/ico/\u0411\u0435\u0437 \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u044f.ico"
+  },
+  {
+   "optionDest": "name",
+   "value": "Draftly"
+  },
+  {
+   "optionDest": "clean_build",
+   "value": false
+  },
+  {
+   "optionDest": "strip",
+   "value": false
+  },
+  {
+   "optionDest": "noupx",
+   "value": false
+  },
+  {
+   "optionDest": "disable_windowed_traceback",
+   "value": false
+  },
+  {
+   "optionDest": "uac_admin",
+   "value": false
+  },
+  {
+   "optionDest": "uac_uiaccess",
+   "value": false
+  },
+  {
+   "optionDest": "argv_emulation",
+   "value": false
+  },
+  {
+   "optionDest": "bootloader_ignore_signals",
+   "value": false
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/ai_helper.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/app_ui.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/calendar_window.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/data_manager.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/database_ui.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/editor_ui.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/main.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/notion_pages.json;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/sync_manager.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/test.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/theme.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/ui_utils.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/windows.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/ai_db;ai_db/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/backups;backups/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/__pycache__;__pycache__/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/1/PycharmProjects/PythonProject/itproger/project/data;data/"
+  },
+  {
+   "optionDest": "hiddenimports",
+   "value": "chromadb"
+  },
+  {
+   "optionDest": "hiddenimports",
+   "value": "chromadb.telemetry.product.posthog"
+  },
+  {
+   "optionDest": "collect_all",
+   "value": "chromadb"
+  }
+ ],
+ "nonPyinstallerOptions": {
+  "increaseRecursionLimit": true,
+  "manualArguments": ""
+ }
+}
